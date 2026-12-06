@@ -602,7 +602,6 @@ function Root() {
 }
 
 registerRootComponent(Root);
-
 // ---------- styles ----------
 const s = StyleSheet.create({
   root: { flex: 1, backgroundColor: C.bg, direction: 'rtl' },
@@ -653,4 +652,25 @@ const s = StyleSheet.create({
   stepNum: { width: 36, textAlign: 'center', fontSize: 17, fontWeight: '700', color: C.ink },
   tabs: { flexDirection: 'row', marginTop: 22, borderBottomWidth: 1, borderBottomColor: C.line },
   tab: { paddingVertical: 10, marginEnd: 22, borderBottomWidth: 3, borderBottomColor: 'transparent' },
-  tabOn: { bord
+  tabOn: { borderBottomColor: C.ink },
+  tabTxt: { fontSize: 15, color: C.sub },
+  tabTxtOn: { color: C.ink, fontWeight: '800' },
+  row: { paddingHorizontal: 20, paddingVertical: 16 },
+  rowTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+  name: { flex: 1, fontSize: 16, fontWeight: '700', color: C.ink, textAlign: 'left', writingDirection: 'ltr' },
+  cat: { fontSize: 13, color: C.sub, marginStart: 12 },
+  seg: { flexDirection: 'row', gap: 3, marginTop: 10, direction: 'ltr' },
+  cell: { flex: 1, height: 12, borderRadius: 2 },
+  rowMid: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'flex-start',
+    marginTop: 8,
+  },
+  status: { flex: 1, fontSize: 13, fontWeight: '600' },
+  size: { fontSize: 13, color: C.sub, marginStart: 10 },
+  actions: { flexDirection: 'row', gap: 22, marginTop: 12 },
+  btn: { fontSize: 14, fontWeight: '700' },
+  sep: { height: 1, backgroundColor: C.line, marginHorizontal: 20 },
+  empty: { textAlign: 'center', color: C.sub, fontSize: 15, marginTop: 40, paddingHorizontal: 40, lineHeight: 24 },
+});
