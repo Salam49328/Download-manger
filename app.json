@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "مدير التحميلات",
+    "slug": "download-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.dlmanager.app",
+      "versionCode": 1
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
